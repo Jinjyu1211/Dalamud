@@ -94,5 +94,34 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "LastUpdated":  1785569000
+    },
+    {
+      "Author": "Jinjyu1211 (Original: WorkBuddy)",
+      "Name": "XIVRhythm",
+      "InternalName": "MusicGame",
+      "AssemblyVersion": "0.10.1.0",
+      "Description": "网易云网页播放、BPM 练习、本地音频分析和 mania 谱面演奏，四种玩法、全键位自定义与积分记录。输入 /osu 或 /xivrhythm 打开曲库。",
+      "ApplicableVersion": "any",
+      "RepoUrl": "https://github.com/Jinjyu1211/XIVRhythm",
+      "DalamudApiLevel": 15,
+      "LoadRequiredState": 0,
+      "LoadSync": false,
+      "CanUnloadAsync": true,
+      "LoadPriority": 0,
+      "Punchline": "FF14 四玩法音游：星轨点触、多轨下落、航道飞行与冰火之舞，全键位自定义与积分记录",
+      "AcceptsFeedback": true,
+      "Version": "0.10.1.0",
+      "Tags": [
+        "rhythm",
+        "music",
+        "音游"
+      ],
+      "DownloadLinkInstall": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.1/XIVRhythm-0.10.1.zip",
+      "DownloadLinkUpdate": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.1/XIVRhythm-0.10.1.zip",
+      "DownloadLinkTesting": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.1/XIVRhythm-0.10.1.zip",
+      "LastUpdated": 1798370237,
+      "IsHide": false,
+      "IsTestingExclusive": false,
+      "Changelog": "首次发布。四种玩法、自定义键位与积分记录，优化界面绘制及内存分配。"
     }
 ]
