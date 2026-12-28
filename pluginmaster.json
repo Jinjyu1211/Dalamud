@@ -34,30 +34,30 @@
       "Author": "Jinyu",
       "Name": "XIVRhythm",
       "InternalName": "MusicGame",
-      "AssemblyVersion": "0.10.3.0",
+      "AssemblyVersion": "0.10.4.0",
       "Description": "内置的网易云网页播放、BPM 练习、本地音频分析和 mania 谱面演奏，四种玩法、全键位自定义与积分记录。输入 /osu 或 /xivrhythm 打开曲库。",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/Jinjyu1211/XIVRhythm",
       "DalamudApiLevel": 15,
-      "IconUrl": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.3/icon.png",
+      "IconUrl": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.4/icon.png",
       "LoadRequiredState": 0,
       "LoadSync": false,
       "CanUnloadAsync": true,
       "LoadPriority": 0,
       "Punchline": "FF14 四玩法音游：星轨点触、多轨下落、航道飞行与冰火之舞，全键位自定义与积分记录",
       "AcceptsFeedback": true,
-      "Version": "0.10.3.0",
+      "Version": "0.10.4.0",
       "Tags": [
         "rhythm",
         "music",
         "音游"
       ],
-      "DownloadLinkInstall": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.3/XIVRhythm-0.10.3.zip",
-      "DownloadLinkUpdate": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.3/XIVRhythm-0.10.3.zip",
-      "DownloadLinkTesting": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.3/XIVRhythm-0.10.3.zip",
-      "LastUpdated": 1798445851,
+      "DownloadLinkInstall": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.4/XIVRhythm-0.10.4.zip",
+      "DownloadLinkUpdate": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.4/XIVRhythm-0.10.4.zip",
+      "DownloadLinkTesting": "https://github.com/Jinjyu1211/XIVRhythm/releases/download/v0.10.4/XIVRhythm-0.10.4.zip",
+      "LastUpdated": 1798468718,
       "IsHide": false,
       "IsTestingExclusive": false,
-      "Changelog": "新增音乐缓存目录迁移与数量上限。按 F7 打开音乐缓存设置，默认最多 100 首，超限自动清理最早的缓存。"
+      "Changelog": "修复缓存读取失效问题"
     }
 ]
