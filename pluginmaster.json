@@ -59,5 +59,35 @@
       "IsHide": false,
       "IsTestingExclusive": false,
       "Changelog": "修复缓存读取失效问题"
+    },
+    {
+      "Author": "Jinyu（原作者：kano）",
+      "Name": "琉璃的宝石",
+      "InternalName": "ruri",
+      "AssemblyVersion": "0.1.9.6",
+      "Description": "改版自 kano 的插件，接入 SirenCraft。",
+      "ApplicableVersion": "any",
+      "RepoUrl": "https://github.com/Jinjyu1211/ruri-open",
+      "Tags": [
+        "crafting",
+        "gathering",
+        "planner",
+        "ruri"
+      ],
+      "DalamudApiLevel": 15,
+      "LoadRequiredState": 0,
+      "LoadSync": false,
+      "CanUnloadAsync": false,
+      "LoadPriority": 0,
+      "IconUrl": "https://raw.githubusercontent.com/Jinjyu1211/ruri-open/main/src/Ruri.Plugin/images/icon.png",
+      "Punchline": "改版自 kano 的插件，接入 SirenCraft。",
+      "Changelog": "新增游戏内制作求解器，支持模拟、宏生成和实时推荐。接入 SirenCraft，优化宇宙探索的制作进度、品质规划和任务专属技能使用。",
+      "AcceptsFeedback": true,
+      "DownloadLinkInstall": "https://github.com/Jinjyu1211/ruri-open/releases/download/v0.1.9.6/latest.zip",
+      "DownloadLinkUpdate": "https://github.com/Jinjyu1211/ruri-open/releases/download/v0.1.9.6/latest.zip",
+      "DownloadLinkTesting": "https://github.com/Jinjyu1211/ruri-open/releases/download/v0.1.9.6/latest.zip",
+      "LastUpdated": 1798622740,
+      "IsHide": false,
+      "IsTestingExclusive": false
     }
 ]
